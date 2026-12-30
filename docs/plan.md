@@ -1,6 +1,6 @@
 # Feature plan and build order
 
-**State: approved by Bijoy on 30 December 2026. All 8 steps are built and tested on a local site. Not released yet.**
+**State: approved by Bijoy on 30 December 2026. All 8 steps are built and tested on a local site. Version 1.0.0 is on GitHub.**
 
 ## The idea
 
@@ -131,4 +131,4 @@ WooCommerce and Elementor are installed on the local site.
 - **The key is as strong as an administrator password.** Anyone who has it controls the whole site. On a live site it needs HTTPS.
 - **There is no question before a change.** A wrong instruction can delete orders or pages. Make a backup before using it on a live site. Deleted database content has no automatic way back.
 - **Text on the site can mislead an AI**, for example a comment that contains instructions. With full power the damage can be large, so use a good AI model.
-- **WordPress.org may refuse it**, because it runs any PHP code. Plan: give out the zip from GitHub, and ask the plugin team before submitting.
+- **Not for the WordPress.org directory.** It does not accept new plugins that run any code ([FAQ](https://developer.wordpress.org/plugins/wordpress-org/plugin-developer-faq/)). The zip is on GitHub instead.
