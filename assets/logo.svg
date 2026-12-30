@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="SiteKeycard">
+  <defs>
+    <linearGradient id="skc-front" x1="8" y1="6" x2="34" y2="46" gradientUnits="userSpaceOnUse"><stop stop-color="#5C6BFF"/><stop offset="1" stop-color="#2530C9"/></linearGradient>
+    <linearGradient id="skc-back" x1="22" y1="2" x2="46" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#FFA07F"/><stop offset="1" stop-color="#FF6B4A"/></linearGradient>
+    <clipPath id="skc-clip"><rect x="5" y="7" width="28" height="38" rx="7"/></clipPath>
+  </defs>
+  <rect x="16" y="4" width="26" height="36" rx="7" transform="rotate(14 29 22)" fill="url(#skc-back)"/>
+  <rect x="5" y="7" width="28" height="38" rx="7" fill="url(#skc-front)" fill-opacity=".93"/>
+  <path d="M5 7h19L5 36z" fill="#fff" fill-opacity=".13" clip-path="url(#skc-clip)"/>
+  <rect x="13.500" y="12" width="11" height="3" rx="1.500" fill="#fff"/>
+  <path d="M19 21.500a5.200 5.200 0 0 0-2.700 9.650L14.900 37.300a1.200 1.200 0 0 0 1.170 1.470h5.860a1.200 1.200 0 0 0 1.170-1.470l-1.400-6.150A5.200 5.200 0 0 0 19 21.500z" fill="#fff"/>
+</svg>

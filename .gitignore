@@ -1,0 +1,34 @@
+# vendor/ is committed: it holds the autoloader and the MCP package, so the plugin works without Composer.
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Systems and editors
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*.orig
+
+# Local development
+/node_modules/
+/build/
+/.phpunit.cache/
+
+# Private notes, only on this computer
+/docs/reference/
+
+# Zips made by composer export
+/release/

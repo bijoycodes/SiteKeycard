@@ -1,0 +1,42 @@
+{
+    "name": "bijoycodes/sitekeycard",
+    "description": "Give your AI app full administrator power over your WordPress site, with an auth key.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Bijoy\\SiteKeycard\\": "includes/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Saif Uddin Bijoy",
+            "homepage": "https://bijoydev.vercel.app",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "wordpress/mcp-adapter": "0.7.4",
+        "automattic/jetpack-autoloader": "^6.0"
+    },
+    "scripts": {
+        "export": [
+            "npm run build --silent",
+            "@composer dump-autoload --optimize --no-dev --quiet",
+            "@php bin/export.php"
+        ]
+    },
+    "scripts-descriptions": {
+        "export": "Make release/sitekeycard-<version>.zip"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform": {
+            "php": "7.4.0"
+        },
+        "allow-plugins": {
+            "automattic/jetpack-autoloader": true
+        }
+    }
+}
