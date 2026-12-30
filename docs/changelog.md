@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (not released)
+## 1.0.0 (2026-12-30)
 
 - Base of the plugin: structure, autoloader, admin page with React and Tailwind CSS, and `composer export`.
 - Connection for AI apps with auth keys: make, name, see, copy, turn on and off, delete, test.
